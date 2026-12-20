@@ -1,6 +1,6 @@
 # grok-page-brief
 
-A small, zero-dependency Python 3.10+ CLI that fetches a public web page (or reads a local HTML/text file), extracts readable text using the standard library `html.parser`, and prints an offline brief with title, word count, top keywords, and an extractive summary.
+Sometimes I just want the gist of a page without opening ten tabs. This reads a URL or a local HTML file, pulls out the readable text, and prints a short brief: title, word count, keywords, summary. Pure standard library, works offline on local files.
 
 An optional `--ai` mode sends the extracted text (truncated to `--max-chars`, with a clear note when truncation occurs) to the xAI Grok API (`https://api.x.ai/v1/chat/completions`) and returns a structured brief containing a summary, key points, and entities.
 
@@ -23,7 +23,7 @@ An optional `--ai` mode sends the extracted text (truncated to `--max-chars`, wi
 No package installation is required. Clone or copy this directory and run the script directly:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Chenwinny/grok-page-brief.git
 cd grok-page-brief
 python3 grok_page_brief.py --help
 ```
