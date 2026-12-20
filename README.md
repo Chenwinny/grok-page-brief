@@ -2,6 +2,8 @@
 
 Sometimes I just want the gist of a page without opening ten tabs. This reads a URL or a local HTML file, pulls out the readable text, and prints a short brief: title, word count, keywords, summary. Pure standard library, works offline on local files.
 
+![demo](assets/demo.png)
+
 An optional `--ai` mode sends the extracted text (truncated to `--max-chars`, with a clear note when truncation occurs) to the xAI Grok API (`https://api.x.ai/v1/chat/completions`) and returns a structured brief containing a summary, key points, and entities.
 
 ## Features
